@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sweet Cravings | Cakes, Chocolates, Candy & More</title>
+
+    <meta name="description"
+        content="Explore delicious cakes, candies, chocolates, beverages, coffee, tea and savory snacks at Sweet Cravings.">
+
+    <meta name="keywords"
+        content="cakes, birthday cakes, chocolate, candy, beverages, coffee, tea, savories, bakery">
+
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#1d110d">
+
+    <link rel="canonical" href="https://www.yourdomain.com/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Sweet Cravings">
+    <meta property="og:title" content="Sweet Cravings | Premium Treats">
+    <meta property="og:description"
+        content="Discover delicious cakes, chocolates, candies and refreshing beverages.">
+    <meta property="og:url" content="https://www.yourdomain.com/">
+    <meta property="og:image"
+        content="https://www.yourdomain.com/sweet-cravings-og.png">
+    <meta property="og:image:alt" content="Sweet Cravings bakery collection">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sweet Cravings">
+    <meta name="twitter:description"
+        content="Discover delicious bakery treats at Sweet Cravings.">
+    <meta name="twitter:image"
+        content="https://www.yourdomain.com/sweet-cravings-og.png">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Bakery",
+        "name": "Sweet Cravings",
+        "description": "A bakery offering cakes, chocolates, candies, beverages and savory snacks.",
+        "image": "https://www.yourdomain.com/sweet-cravings-og.png",
+        "url": "https://www.yourdomain.com/"
+    }
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body data-page="home">
+
+<header>
+
+    <a href="index.html" class="logo">
+        Sweet <span>Cravings</span>
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="cakes.html">Cakes</a>
+        <a href="candy.html">Candy</a>
+        <a href="chocolate.html">Chocolate</a>
+        <a href="beverages.html">Beverages</a>
+        <a href="coffee-tea.html">Coffee & Tea</a>
+        <a href="savories.html">Savories</a>
+    </nav>
+
+    <button class="cart-button" onclick="toggleCart()">
+        🛒 Cart <span id="cart-count">0</span>
+    </button>
+
+</header>
+
+<main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">A LITTLE JOY IN EVERY BITE</p>
+
+            <h1>
+                Life is sweeter<br>
+                with <span>Sweet Cravings.</span>
+            </h1>
+
+            <p>
+                Discover your favourite cakes, chocolates,
+                candies and delicious treats.
+            </p>
+
+            <a href="#categories" class="main-button">
+                Explore Collection
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Categories -->
+    <section class="section" id="categories">
+
+        <p class="eyebrow">EXPLORE OUR WORLD</p>
+
+        <h2>What are you craving today?</h2>
+
+        <div class="category-grid">
+
+            <a href="cakes.html" class="category-card">
+                <span>🎂</span>
+                <h3>Cakes</h3>
+                <p>Celebrate with sweetness</p>
+            </a>
+
+            <a href="candy.html" class="category-card">
+                <span>🍬</span>
+                <h3>Candy</h3>
+                <p>Sweet little happiness</p>
+            </a>
+
+            <a href="chocolate.html" class="category-card">
+                <span>🍫</span>
+                <h3>Chocolate</h3>
+                <p>Made for chocolate lovers</p>
+            </a>
+
+            <a href="beverages.html" class="category-card">
+                <span>🥤</span>
+                <h3>Beverages</h3>
+                <p>Refresh your mood</p>
+            </a>
+
+            <a href="coffee-tea.html" class="category-card">
+                <span>☕</span>
+                <h3>Coffee & Tea</h3>
+                <p>Your perfect cup</p>
+            </a>
+
+            <a href="savories.html" class="category-card">
+                <span>🥐</span>
+                <h3>Savories</h3>
+                <p>Delicious crispy bites</p>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Featured Products -->
+    <section class="section featured">
+
+        <p class="eyebrow">HANDPICKED FOR YOU</p>
+
+        <h2>Popular Treats</h2>
+
+        <div class="product-grid" id="product-grid"></div>
+
+    </section>
+
+
+    <!-- Quote -->
+    <section class="quote-section">
+
+        <h2>Happiness is homemade. ❤️</h2>
+
+        <p>Every bite tells a delicious story.</p>
+
+    </section>
+
+</main>
+
+
+<!-- Cart -->
+<div id="cart-panel" class="cart-panel">
+
+    <div class="cart-heading">
+
+        <h2>Your Cart 🛒</h2>
+
+        <button onclick="toggleCart()">✕</button>
+
+    </div>
+
+    <div id="cart-items"></div>
+
+    <div class="cart-bottom">
+
+        <h3>
+            Total: ₹<span id="cart-total">0</span>
+        </h3>
+
+        <button class="main-button" onclick="checkout()">
+            Checkout
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- Footer -->
+<footer>
+
+    <h2>Sweet <span>Cravings</span></h2>
+
+    <p>Making every moment a little sweeter.</p>
+
+    <p>
+        © 2026 Sweet Cravings. All rights reserved.
+    </p>
+
+</footer>
+
+</body>
+</html>

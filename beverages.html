@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beverages | Sweet Cravings</title>
+    <meta name="description" content="Enjoy refreshing juices, milkshakes, smoothies and cold beverages at Sweet Cravings.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.yourdomain.com/beverages.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Beverages | Sweet Cravings">
+    <meta property="og:description" content="Refresh yourself with delicious drinks.">
+    <meta property="og:image" content="https://www.yourdomain.com/sweet-cravings-og.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body data-page="beverages">
+
+<header>
+    <a href="index.html" class="logo">Sweet <span>Cravings</span></a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="candy.html">Candy</a>
+        <a href="chocolate.html">Chocolate</a>
+        <a href="beverages.html">Beverages</a>
+        <a href="coffee-tea.html">Coffee & Tea</a>
+        <a href="savories.html">Savories</a>
+    </nav>
+    <button class="cart-button" onclick="toggleCart()">🛒 Cart <span id="cart-count">0</span></button>
+</header>
+
+<main>
+    <section class="page-banner">
+        <p class="eyebrow">SIP SOMETHING DELICIOUS</p>
+        <h1>Beverages 🥤</h1>
+        <p>Refreshing drinks for every mood.</p>
+    </section>
+
+    <section class="section">
+        <div class="product-grid" id="product-grid"></div>
+    </section>
+</main>
+
+<div id="cart-panel" class="cart-panel">
+    <div class="cart-heading"><h2>Your Cart 🛒</h2><button onclick="toggleCart()">✕</button></div>
+    <div id="cart-items"></div>
+    <div class="cart-bottom">
+        <h3>Total: ₹<span id="cart-total">0</span></h3>
+        <button class="main-button" onclick="checkout()">Checkout</button>
+    </div>
+</div>
+
+<footer>
+    <h2>Sweet <span>Cravings</span></h2>
+    <p>Making every moment a little sweeter.</p>
+    <p>© 2026 Sweet Cravings. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
