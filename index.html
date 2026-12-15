@@ -38,16 +38,53 @@
     <meta name="twitter:image"
         content="https://www.yourdomain.com/sweet-cravings-og.png">
 
-    <!-- Structured Data -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Bakery",
-        "name": "Sweet Cravings",
-        "description": "A bakery offering cakes, chocolates, candies, beverages and savory snacks.",
-        "image": "https://www.yourdomain.com/sweet-cravings-og.png",
-        "url": "https://www.yourdomain.com/"
+   <!-- JSON-LD Structured Data -->
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Sweet Cravings",
+    "description": "Explore delicious cakes, candies, chocolates, beverages, coffee, tea and savory snacks at Sweet Cravings.",
+    "url": "https://www.yourdomain.com/",
+    "image": "https://www.yourdomain.com/sweet-cravings-og.png",
+    "priceRange": "₹25 - ₹700",
+    "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Sweet Cravings Menu",
+        "itemListElement": [
+            {
+                "@type": "OfferCatalog",
+                "name": "Cakes",
+                "url": "https://www.yourdomain.com/cakes.html"
+            },
+            {
+                "@type": "OfferCatalog",
+                "name": "Candy",
+                "url": "https://www.yourdomain.com/candy.html"
+            },
+            {
+                "@type": "OfferCatalog",
+                "name": "Chocolate",
+                "url": "https://www.yourdomain.com/chocolate.html"
+            },
+            {
+                "@type": "OfferCatalog",
+                "name": "Beverages",
+                "url": "https://www.yourdomain.com/beverages.html"
+            },
+            {
+                "@type": "OfferCatalog",
+                "name": "Coffee & Tea",
+                "url": "https://www.yourdomain.com/coffee-tea.html"
+            },
+            {
+                "@type": "OfferCatalog",
+                "name": "Savories",
+                "url": "https://www.yourdomain.com/savories.html"
+            }
+        ]
     }
+}
     </script>
 
     <link rel="stylesheet" href="style.css">
